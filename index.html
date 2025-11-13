@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shadow X</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="contenedor">
+    <header>
+      <img src="logo.png" alt="Logo del sitio">
+      <h1>Shadow X</h1>
+    </header>
+
+    <main>
+      <p>Haz clic en el siguiente enlace para ver un video:</p>
+      <a id="video-link" href="https://youtu.be/sAjViiKF30U?si=Mhtb3Xmo92PGZWWC" target="_blank">
+        Ver video en YouTube
+      </a>
+
+      <hr>
+      <h2>Gestión de Usuarios</h2>
+
+      <form id="formUsuario">
+        <input type="hidden" id="id">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="email" id="correo" placeholder="Correo" required>
+        <input type="number" id="edad" placeholder="Edad" required>
+        <button type="submit">Guardar</button>
+      </form>
+
+      <table border="1" width="100%">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>Edad</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaUsuarios"></tbody>
+      </table>
+    </main>
+
+    <footer>
+      <p><strong>Curso:</strong> Conceptualización de servicios en la nube</p>
+      <p><strong>Nombre:</strong> Andy Chavez Proa</p>
+      <p><strong>Código:</strong> 224066118</p>
+      <p><strong>Correo:</strong> andy.chavez24a@udgvirtual.udg.mx</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
